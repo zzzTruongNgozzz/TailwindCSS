@@ -1,0 +1,1347 @@
+<!doctype html>
+<html lang="vi" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      property="og:title"
+      content="CLB Taekwondo CH - Rèn Kỷ Luật & Tự Tin"
+    />
+    <meta
+      property="og:description"
+      content="Đăng ký học thử miễn phí cho trẻ từ 5-15 tuổi."
+    />
+    <meta property="og:image" content="link-hinh-anh.jpg" />
+    <meta property="og:type" content="website" />
+
+    <!-- favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="57x57"
+      href="./favicon/apple-icon-57x57.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="60x60"
+      href="./favicon/apple-icon-60x60.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="72x72"
+      href="./favicon/apple-icon-72x72.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="76x76"
+      href="./favicon/apple-icon-76x76.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="114x114"
+      href="./favicon/apple-icon-114x114.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="120x120"
+      href="./favicon/apple-icon-120x120.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="144x144"
+      href="./favicon/apple-icon-144x144.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="152x152"
+      href="./favicon/apple-icon-152x152.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./favicon/apple-icon-180x180.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="./favicon/android-icon-192x192.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="./favicon/favicon-96x96.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./favicon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <style>
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+
+    <title>CH Taekwondo</title>
+  </head>
+
+  <body class="bg-slate-950 text-white">
+    <!-- ================= NAVBAR PRO MAX ================= -->
+    <header class="border-b border-slate-800 bg-slate-950 sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between py-4">
+          <!-- Logo -->
+          <a
+            href="#"
+            class="text-2xl font-extrabold bg-gradient-to-r from-red-500 to-yellow-400 bg-clip-text text-transparent hover:scale-105 transition duration-300"
+          >
+            CH-Taekwondo
+          </a>
+
+          <!-- Desktop Menu -->
+          <ul class="hidden md:flex gap-8 font-semibold">
+            <li>
+              <a
+                href="./index.html"
+                class="nav-link hover:text-red-500 transition"
+                >Trang chủ</a
+              >
+            </li>
+            <li>
+              <a href="#about" class="nav-link hover:text-red-500 transition"
+                >Giới thiệu</a
+              >
+            </li>
+            <li>
+              <a href="#pricing" class="nav-link hover:text-red-500 transition"
+                >Học phí</a
+              >
+            </li>
+          </ul>
+
+          <a
+            href="#contact"
+            class="hidden md:inline-block bg-red-600 hover:bg-red-700 px-5 py-2 rounded-full font-semibold transition"
+          >
+            Liên hệ
+          </a>
+
+          <!-- Hamburger Icon -->
+          <button
+            id="menuBtn"
+            class="md:hidden flex flex-col justify-center items-center gap-1 w-8 h-8 group"
+          >
+            <span
+              class="w-6 h-[2px] bg-white transition-all duration-300"
+            ></span>
+            <span
+              class="w-6 h-[2px] bg-white transition-all duration-300"
+            ></span>
+            <span
+              class="w-6 h-[2px] bg-white transition-all duration-300"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Overlay -->
+    <div
+      id="overlay"
+      class="fixed inset-0 bg-black/50 backdrop-blur-sm opacity-0 pointer-events-none transition duration-300 z-40"
+    ></div>
+
+    <!-- Mobile Slide Menu -->
+    <div
+      id="mobileMenu"
+      class="fixed top-0 right-0 h-full w-72 bg-slate-900 border-l border-slate-800 transform translate-x-full transition duration-500 ease-in-out z-50 p-8"
+    >
+      <ul class="flex flex-col gap-8 font-semibold mt-16">
+        <li><a href="#" class="hover:text-red-500 transition">Trang chủ</a></li>
+        <li>
+          <a href="#" class="hover:text-red-500 transition">Giới thiệu</a>
+        </li>
+        <li><a href="#" class="hover:text-red-500 transition">Học phí</a></li>
+
+        <li>
+          <a
+            href="#"
+            class="inline-block bg-red-600 hover:bg-red-700 px-6 py-3 rounded-full text-center transition"
+          >
+            Liên hệ
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <section class="py-20 bg-slate-900">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Hình ảnh CLB chúng tôi
+          </h2>
+        </div>
+
+        <div id="sliderWrapper" class="relative overflow-hidden rounded-2xl">
+          <!-- SLIDER -->
+          <div
+            id="slider"
+            class="flex transition-transform duration-700 ease-in-out"
+          >
+            <img
+              src="./img/slider1.jpg"
+              class="w-full flex-shrink-0 object-cover h-72 md:h-[500px]"
+            />
+
+            <img
+              src="./img/slider2.jpg"
+              class="w-full flex-shrink-0 object-cover h-72 md:h-[500px]"
+            />
+
+            <img
+              src="./img/slider3.jpg"
+              class="w-full flex-shrink-0 object-cover h-72 md:h-[500px]"
+            />
+          </div>
+
+          <!-- Prev -->
+          <button
+            id="prevBtn"
+            class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/40 hover:bg-black/70 p-3 rounded-full transition text-white z-10"
+          >
+            ❮
+          </button>
+
+          <!-- Next -->
+          <button
+            id="nextBtn"
+            class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/40 hover:bg-black/70 p-3 rounded-full transition text-white z-10"
+          >
+            ❯
+          </button>
+
+          <!-- Dots -->
+          <div
+            id="dots"
+            class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3 z-10"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HERO ================= -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+          <div class="text-center md:text-left">
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-6">
+              Rèn luyện thể chất <br class="hidden md:block" />
+              Xây dựng kỷ luật
+            </h1>
+
+            <p class="text-slate-400 mb-8 leading-relaxed">
+              Không chỉ là một lớp học võ, CLB Taekwondo CH là nơi giúp trẻ rèn
+              luyện tính kỷ luật, sự tập trung và tinh thần tự tin ngay từ nhỏ.
+              Với chương trình đào tạo phù hợp từng độ tuổi cùng sự hướng dẫn
+              tận tâm của huấn luyện viên, chúng tôi đồng hành cùng phụ huynh
+              trong việc xây dựng nền tảng thể chất và nhân cách vững chắc cho
+              con em mình.
+            </p>
+          </div>
+
+          <div>
+            <img src="./img/hero.jpg" class="rounded-2xl shadow-xl" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BENEFITS ================= -->
+    <section class="py-20 bg-slate-900">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Lợi ích khi học Taekwondo
+          </h2>
+          <p class="text-slate-400">Hành trình phát triển toàn diện cho trẻ</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="bg-slate-800 p-8 rounded-xl hover:-translate-y-2 transition"
+          >
+            <h3 class="text-xl font-semibold mb-3">Tăng cường thể chất</h3>
+            <p class="text-slate-400">Phát triển sức mạnh và chiều cao.</p>
+          </div>
+
+          <div
+            class="bg-slate-800 p-8 rounded-xl hover:-translate-y-2 transition"
+          >
+            <h3 class="text-xl font-semibold mb-3">Rèn luyện kỷ luật</h3>
+            <p class="text-slate-400">Hình thành tính tự giác và tập trung.</p>
+          </div>
+
+          <div
+            class="bg-slate-800 p-8 rounded-xl hover:-translate-y-2 transition"
+          >
+            <h3 class="text-xl font-semibold mb-3">Tự tin & Tự vệ</h3>
+            <p class="text-slate-400">Trang bị kỹ năng bảo vệ bản thân.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COACH ================= -->
+    <section id="about" class="py-20 bg-slate-950">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Title -->
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold">
+            Đội Ngũ Huấn Luyện Viên
+          </h2>
+          <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+            Đội ngũ giàu kinh nghiệm, tận tâm và luôn đặt sự phát triển của học
+            viên lên hàng đầu.
+          </p>
+        </div>
+
+        <!-- HLV CHÍNH -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
+          <div class="flex justify-center">
+            <img
+              src="./img/avatar.jpg"
+              class="rounded-2xl shadow-xl max-w-md hover:scale-105 transition duration-500"
+            />
+          </div>
+
+          <div>
+            <h3 class="text-2xl md:text-3xl font-bold mb-4">
+              HLV Chính: Cô LÊ THỊ CẨM HIỀN
+            </h3>
+
+            <p class="text-slate-400 mb-6">
+              Hơn 10 năm kinh nghiệm giảng dạy và đào tạo Taekwondo thiếu nhi và
+              thanh thiếu niên. Luôn chú trọng rèn luyện kỷ luật, sự tự tin và
+              tinh thần võ đạo cho học viên.
+            </p>
+
+            <ul class="space-y-3 text-slate-300">
+              <li>🏅 Đai đen 4 đẳng Taekwondo</li>
+              <li>👩‍🏫 Trọng tài quốc gia</li>
+              <li>🏆 Đạt nhiều huy chương vàng</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2 COACH PHỤ -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-10">
+          <!-- Coach 2 -->
+          <div
+            class="bg-slate-900 rounded-2xl p-8 text-center hover:-translate-y-2 hover:shadow-2xl transition duration-500 border border-slate-800"
+          >
+            <img
+              src="./img/avatar2.jpg"
+              class="w-32 h-32 mx-auto rounded-full object-cover mb-6 border"
+            />
+
+            <h4 class="text-xl font-semibold mb-2">Cô NGUYỄN THỊ HỒNG THI</h4>
+
+            <p class="text-slate-400 mb-4">
+              Chuyên đào tạo lớp thiếu nhi từ 5–10 tuổi, tập trung phát triển
+              nền tảng kỹ thuật.
+            </p>
+
+            <ul class="text-slate-300 space-y-2 text-sm">
+              <li>🥋 Đai đen 3 đẳng</li>
+              <li>🏆 HLV đội tuyển trẻ</li>
+            </ul>
+          </div>
+
+          <!-- Coach 3 -->
+          <div
+            class="bg-slate-900 rounded-2xl p-8 text-center hover:-translate-y-2 hover:shadow-2xl transition duration-500 border border-slate-800"
+          >
+            <img
+              src="./img/avatar3.jpg"
+              class="w-32 h-32 mx-auto rounded-full object-cover mb-6 border"
+            />
+
+            <h4 class="text-xl font-semibold mb-2">Cô TRẦN THỊ NGỌC OANH</h4>
+
+            <p class="text-slate-400 mb-4">
+              Chuyên đào tạo kỹ thuật thi đấu và nâng cao thể lực cho học viên.
+            </p>
+
+            <ul class="text-slate-300 space-y-2 text-sm">
+              <li>🥋 Đai đen 2 đẳng</li>
+
+              <li>👶 Chuyên đào tạo thiếu nhi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING PRO ================= -->
+    <section
+      id="pricing"
+      class="py-28 bg-slate-950 relative overflow-hidden reveal"
+    >
+      <!-- Background Glow -->
+      <div
+        class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-red-600/20 blur-[150px] rounded-full pointer-events-none"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <!-- Title -->
+        <div class="text-center mb-20">
+          <h2 class="text-4xl md:text-5xl font-bold mb-6">Học phí & Gói tập</h2>
+          <p class="text-slate-400 text-lg">
+            Đầu tư cho sự phát triển toàn diện
+          </p>
+        </div>
+
+        <!-- GRID -->
+        <div class="group grid grid-cols-1 md:grid-cols-3 gap-12">
+          <!-- CARD 1 -->
+          <div
+            class="pricing-card opacity-0 translate-y-12 transition-all duration-500 bg-slate-900/70 backdrop-blur border border-slate-800 p-10 rounded-3xl hover:scale-110 hover:-translate-y-4 hover:z-10 hover:shadow-[0_20px_80px_rgba(0,0,0,0.6)] group-hover:scale-95 group-hover:opacity-40 hover:!scale-110 hover:!opacity-100"
+          >
+            <h3 class="text-xl font-semibold mb-6">Gói Cơ Bản</h3>
+
+            <p class="text-4xl font-bold mb-8">
+              300.000đ
+              <span class="text-base text-slate-400 font-normal">/tháng</span>
+            </p>
+
+            <ul class="space-y-4 text-slate-300 mb-10">
+              <li>✔ 6 buổi / tuần</li>
+              <li>✔ Đồng phục cơ bản</li>
+              <li>✔ Hỗ trợ thi đai</li>
+            </ul>
+
+            <a
+              href="#contact"
+              class="block w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 transition text-center"
+            >
+              Đăng ký
+            </a>
+          </div>
+
+          <!-- CARD 2 (NỔI BẬT) -->
+          <div
+            class="pricing-card opacity-0 translate-y-12 transition-all duration-500 relative bg-gradient-to-br from-red-600 to-red-800 p-10 rounded-3xl shadow-2xl hover:scale-110 hover:-translate-y-4 hover:z-10 group-hover:scale-95 group-hover:opacity-40 hover:!scale-110 hover:!opacity-100"
+          >
+            <div
+              class="absolute -top-4 left-1/2 -translate-x-1/2 bg-white text-red-600 px-4 py-1 rounded-full text-sm font-semibold shadow"
+            >
+              Phổ biến nhất
+            </div>
+
+            <h3 class="text-xl font-semibold mb-6">Gói Nâng Cao</h3>
+
+            <p class="text-4xl font-bold mb-8">
+              300.000đ
+              <span class="text-base font-normal">/tháng</span>
+            </p>
+
+            <ul class="space-y-4 mb-10">
+              <li>✔ 3 buổi / tuần (19h00, T3-T5-T7)</li>
+              <li>✔ Hỗ trợ thi đấu</li>
+              <li>✔ Theo dõi tiến bộ cá nhân</li>
+            </ul>
+
+            <a
+              href="#contact"
+              class="block w-full text-center py-3 rounded-xl bg-white text-red-600 font-semibold hover:bg-gray-100 transition relative z-20 text-center"
+            >
+              Đăng ký ngay
+            </a>
+          </div>
+
+          <!-- CARD 3 -->
+          <div
+            class="pricing-card opacity-0 translate-y-12 transition-all duration-500 bg-slate-900/70 backdrop-blur border border-slate-800 p-10 rounded-3xl hover:scale-110 hover:-translate-y-4 hover:z-10 hover:shadow-[0_20px_80px_rgba(0,0,0,0.6)] group-hover:scale-95 group-hover:opacity-40 hover:!scale-110 hover:!opacity-100"
+          >
+            <h3 class="text-xl font-semibold mb-6">Gói Thi Đấu</h3>
+
+            <p class="text-4xl font-bold mb-8">
+              500.000đ
+              <span class="text-base text-slate-400 font-normal">/tháng</span>
+            </p>
+
+            <ul class="space-y-4 text-slate-300 mb-10">
+              <li>✔ 5 buổi / tuần</li>
+              <li>✔ Huấn luyện chuyên sâu</li>
+              <li>✔ Tham gia giải đấu</li>
+            </ul>
+
+            <a
+              href="#contact"
+              class="block w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 transition text-center"
+            >
+              Đăng ký
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+    <section class="py-28 bg-slate-900 relative overflow-hidden reveal">
+      <!-- Background glow -->
+      <div
+        class="absolute top-0 right-0 w-[500px] h-[500px] bg-red-600/20 blur-[120px] rounded-full pointer-events-none"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <!-- Title -->
+        <div class="text-center mb-20">
+          <h2 class="text-4xl md:text-5xl font-bold mb-6">
+            Thành Tích Nổi Bật
+          </h2>
+          <p class="text-slate-400 text-lg">
+            Những con số thể hiện chất lượng đào tạo
+          </p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
+          <!-- Item -->
+          <div class="stat-item">
+            <h3 class="text-5xl font-bold text-red-500 mb-4">
+              <span class="counter" data-target="200">0</span>+
+            </h3>
+            <p class="text-slate-300">Học viên đang theo học</p>
+          </div>
+
+          <div class="stat-item">
+            <h3 class="text-5xl font-bold text-red-500 mb-4">
+              <span class="counter" data-target="15">0</span>+
+            </h3>
+            <p class="text-slate-300">Huy chương vàng</p>
+          </div>
+
+          <div class="stat-item">
+            <h3 class="text-5xl font-bold text-red-500 mb-4">
+              <span class="counter" data-target="5">0</span>+
+            </h3>
+            <p class="text-slate-300">Năm kinh nghiệm</p>
+          </div>
+
+          <div class="stat-item">
+            <h3 class="text-5xl font-bold text-red-500 mb-4">
+              <span class="counter" data-target="98">0</span>%
+            </h3>
+            <p class="text-slate-300">Phụ huynh hài lòng</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIAL SLIDER HORIZONTAL ================= -->
+    <section class="py-28 bg-slate-950 overflow-hidden reveal">
+      <div class="max-w-5xl mx-auto px-6">
+        <!-- Title -->
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold mb-6">
+            Phụ Huynh Nói Gì Về Chúng Tôi
+          </h2>
+          <p class="text-slate-400 text-lg">
+            Sự tin tưởng là động lực phát triển của CLB
+          </p>
+        </div>
+
+        <!-- Slider -->
+        <div class="relative overflow-hidden">
+          <div
+            id="testimonialSlider"
+            class="flex transition-transform duration-700 ease-in-out"
+          >
+            <!-- Slide 1 -->
+            <div class="min-w-full px-4">
+              <div
+                class="bg-slate-900/80 backdrop-blur border border-slate-800 p-10 rounded-3xl text-center"
+              >
+                <img
+                  src="https://i.pravatar.cc/100?img=1"
+                  class="w-20 h-20 rounded-full mx-auto mb-6 border-4 border-red-600"
+                />
+
+                <p class="text-slate-300 text-lg mb-6">
+                  Sau 3 tháng học, con tôi tự tin và kỷ luật hơn rất nhiều. Tôi
+                  thực sự hài lòng về môi trường tại CLB.
+                </p>
+
+                <h4 class="font-semibold text-xl">Chị Lan</h4>
+                <p class="text-slate-400 text-sm">Phụ huynh học viên</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="min-w-full px-4">
+              <div
+                class="bg-slate-900/80 backdrop-blur border border-slate-800 p-10 rounded-3xl text-center"
+              >
+                <img
+                  src="https://i.pravatar.cc/100?img=2"
+                  class="w-20 h-20 rounded-full mx-auto mb-6 border-4 border-white"
+                />
+
+                <p class="text-lg mb-6">
+                  Huấn luyện viên rất tận tâm. Con tôi đã đạt huy chương chỉ sau
+                  1 năm tập luyện.
+                </p>
+
+                <h4 class="font-semibold text-xl">Anh Minh</h4>
+                <p class="text-sm">Phụ huynh học viên</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="min-w-full px-4">
+              <div
+                class="bg-slate-900/80 backdrop-blur border border-slate-800 p-10 rounded-3xl text-center"
+              >
+                <img
+                  src="https://i.pravatar.cc/100?img=3"
+                  class="w-20 h-20 rounded-full mx-auto mb-6 border-4 border-red-600"
+                />
+
+                <p class="text-slate-300 text-lg mb-6">
+                  Môi trường rèn luyện kỷ luật và thể lực rất tốt. Tôi hoàn toàn
+                  yên tâm khi cho con theo học tại đây.
+                </p>
+
+                <h4 class="font-semibold text-xl">Chị Hương</h4>
+                <p class="text-slate-400 text-sm">Phụ huynh học viên</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA PRO ================= -->
+    <section class="py-28 bg-slate-900 relative overflow-hidden reveal">
+      <!-- Glow effect -->
+      <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-red-600/20 blur-[150px] rounded-full pointer-events-none"
+      ></div>
+
+      <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+          Sẵn Sàng Bắt Đầu Hành Trình Taekwondo?
+        </h2>
+
+        <p class="text-lg md:text-xl text-slate-400 mb-10">
+          Đăng ký buổi học thử miễn phí và trải nghiệm môi trường rèn luyện
+          chuyên nghiệp ngay hôm nay.
+        </p>
+
+        <a
+          href="#contact"
+          class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold text-lg px-12 py-4 rounded-full transition duration-300 hover:scale-110 hover:shadow-[0_20px_60px_rgba(220,38,38,0.6)]"
+        >
+          Đăng Ký Học Thử
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= ĐĂNG KÝ HỌC THỬ ================= -->
+    <section id="contact" class="py-20 bg-slate-900">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold">Đăng Ký Học Thử Miễn Phí</h2>
+
+        <p class="mt-4 text-slate-400">
+          Điền thông tin bên dưới, chúng tôi sẽ liên hệ trong vòng 24h.
+        </p>
+
+        <!-- Success Message -->
+        <div
+          id="successMessage"
+          class="hidden mt-8 p-4 rounded-lg bg-green-600/20 border border-green-500 text-green-400"
+        >
+          🎉 Đăng ký thành công! Chúng tôi sẽ liên hệ sớm.
+        </div>
+
+        <form id="contactForm" class="mt-10 space-y-6 text-left">
+          <div>
+            <label class="block mb-2 text-sm text-slate-300">
+              Họ và tên phụ huynh
+            </label>
+            <input
+              type="text"
+              required
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition"
+            />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-sm text-slate-300">
+              Số điện thoại
+            </label>
+            <input
+              type="tel"
+              required
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition"
+            />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-sm text-slate-300">
+              Tuổi của bé
+            </label>
+            <input
+              type="number"
+              required
+              min="4"
+              max="18"
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition"
+            />
+          </div>
+
+          <button
+            id="submitBtn"
+            type="submit"
+            class="w-full bg-red-600 hover:bg-red-700 py-3 rounded-lg font-semibold transition duration-300 hover:scale-[1.02]"
+          >
+            Gửi Đăng Ký
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER PREMIUM ================= -->
+    <footer
+      class="bg-slate-950 border-t border-slate-800 pt-20 pb-8 relative overflow-hidden"
+    >
+      <!-- Background Glow -->
+      <div
+        class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-red-600/10 blur-[150px] rounded-full pointer-events-none"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-14 mb-16">
+          <!-- Logo + About -->
+          <div>
+            <a
+              href="#"
+              class="text-2xl font-extrabold bg-gradient-to-r from-red-500 to-yellow-400 bg-clip-text text-transparent hover:scale-105 transition duration-300"
+            >
+              CH-Taekwondo
+            </a>
+
+            <p class="text-slate-400 mt-5 leading-relaxed">
+              CLB Taekwondo chuyên đào tạo kỹ năng, kỷ luật và thể lực cho trẻ
+              em và thanh thiếu niên. Môi trường chuyên nghiệp – rèn luyện toàn
+              diện.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-white font-semibold mb-6">Liên Kết</h4>
+            <ul class="space-y-3 text-slate-400">
+              <li>
+                <a href="#" class="hover:text-red-500 transition duration-300">
+                  Trang chủ
+                </a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-red-500 transition duration-300">
+                  Giới thiệu
+                </a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-red-500 transition duration-300">
+                  Học phí
+                </a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-red-500 transition duration-300">
+                  Liên hệ
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-white font-semibold mb-6">Liên Hệ</h4>
+            <ul class="space-y-4 text-slate-400">
+              <li>
+                <a
+                  href="http://565 Đ. Kinh Dương Vương, An Lạc, Bình Tân, Thành phố Hồ Chí Minh, Việt Nam"
+                  target="_blank"
+                  >📍 TTVH-TDTT Quận Bình Tân</a
+                >
+              </li>
+              <li><a href="tel:+000000000"> 📞123456789</a></li>
+              <li>
+                <a href="mailto:abc@gmail.com">📧 ch_taekwondo@gmail.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Premium -->
+          <div>
+            <h4 class="text-white font-semibold mb-6">Kết Nối</h4>
+
+            <div class="flex gap-6">
+              <!-- FACEBOOK -->
+              <div class="relative group">
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition duration-500 hover:scale-110 hover:border-blue-500/50 hover:shadow-[0_0_40px_rgba(37,99,235,0.6)]"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-6 h-6 text-white transition duration-500 group-hover:text-blue-500 group-hover:rotate-6"
+                  >
+                    <path
+                      d="M22 12a10 10 0 10-11.5 9.9v-7H8v-3h2.5V9.5c0-2.5 
+                1.5-4 3.8-4 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.3 
+                0-1.7.8-1.7 1.6V12H17l-.4 3h-3v7A10 
+                10 0 0022 12z"
+                    />
+                  </svg>
+                </a>
+
+                <span
+                  class="absolute -bottom-8 left-1/2 -translate-x-1/2 text-xs text-white bg-blue-600 px-3 py-1 rounded opacity-0 group-hover:opacity-100 transition duration-300"
+                >
+                  Facebook
+                </span>
+              </div>
+
+              <!-- ZALO -->
+              <div class="relative group">
+                <a
+                  href="https://zalo.me/"
+                  target="_blank"
+                  class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition duration-500 hover:scale-110 hover:border-sky-400/50 hover:shadow-[0_0_40px_rgba(14,165,233,0.6)]"
+                >
+                  <span
+                    class="text-white font-bold text-lg transition duration-500 group-hover:text-sky-400 group-hover:rotate-6"
+                  >
+                    Z
+                  </span>
+                </a>
+
+                <span
+                  class="absolute -bottom-8 left-1/2 -translate-x-1/2 text-xs text-white bg-sky-500 px-3 py-1 rounded opacity-0 group-hover:opacity-100 transition duration-300"
+                >
+                  Zalo
+                </span>
+              </div>
+
+              <!-- TIKTOK -->
+              <div class="relative group">
+                <a
+                  href="https://www.tiktok.com/@camhien17091997"
+                  target="_blank"
+                  class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white/5 backdrop-blur border border-white/10 transition duration-500 hover:scale-110 hover:border-pink-500/50 hover:shadow-[0_0_40px_rgba(236,72,153,0.6)]"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="w-6 h-6 text-white transition duration-500 group-hover:text-pink-500 group-hover:rotate-6"
+                  >
+                    <path
+                      d="M16.6 5.82A5.01 5.01 0 0014 5V2h-3v13a2 
+                2 0 11-2-2 2 2 0 01.4.04V10a5 5 0 
+                105 5V8.91a8.02 8.02 0 004.6 1.44V7.35a5.01 
+                5.01 0 01-2.4-1.53z"
+                    />
+                  </svg>
+                </a>
+
+                <span
+                  class="absolute -bottom-8 left-1/2 -translate-x-1/2 text-xs text-white bg-pink-600 px-3 py-1 rounded opacity-0 group-hover:opacity-100 transition duration-300"
+                >
+                  TikTok
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div
+          class="border-t border-slate-800 pt-6 text-center text-slate-500 text-sm"
+        >
+          © 2026 TruongNgo. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const form = document.getElementById("contactForm");
+        const successMessage = document.getElementById("successMessage");
+        const submitBtn = document.getElementById("submitBtn");
+
+        if (!form) return;
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          submitBtn.innerText = "Đang gửi...";
+          submitBtn.disabled = true;
+
+          setTimeout(() => {
+            if (typeof fbq !== "undefined") {
+              fbq("track", "Lead");
+            }
+
+            successMessage.classList.remove("hidden");
+            form.reset();
+
+            submitBtn.innerText = "Gửi Đăng Ký";
+            submitBtn.disabled = false;
+
+            setTimeout(() => {
+              successMessage.classList.add("hidden");
+            }, 4000);
+          }, 1200);
+        });
+      });
+    </script>
+
+    <!-- Floating Buttons PRO -->
+    <div class="fixed bottom-6 right-6 flex flex-col items-end gap-4 z-50">
+      <!-- Contact Group -->
+      <div class="flex flex-col gap-3">
+        <!-- CALL -->
+        <a
+          href="tel:0901234567"
+          class="w-12 h-12 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center text-white shadow-lg transition duration-300 hover:scale-110 animate-pulse"
+        >
+          <!-- Phone SVG -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M6.6 10.8a15.05 15.05 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.36 11.36 0 003.6.6 1 1 0 011 1V21a1 1 0 01-1 1C10.07 22 2 13.93 2 4a1 1 0 011-1h3.4a1 1 0 011 1 11.36 11.36 0 00.6 3.6 1 1 0 01-.24 1l-2.16 2.2z"
+            />
+          </svg>
+        </a>
+
+        <!-- MESSENGER -->
+        <a
+          href="https://m.me/yourpage"
+          target="_blank"
+          class="w-12 h-12 bg-blue-600 hover:bg-blue-700 rounded-full flex items-center justify-center text-white shadow-lg transition duration-300 hover:scale-110"
+        >
+          <!-- Messenger SVG -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12 2C6.48 2 2 6.03 2 11c0 2.5 1.2 4.74 3.2 6.36V22l3.1-1.7c1.2.33 2.5.5 3.7.5 5.52 0 10-4.03 10-9s-4.48-9-10-9zm1.2 12.3l-2.2-2.4-4 2.4 4.5-4.8 2.2 2.4 4-2.4-4.5 4.8z"
+            />
+          </svg>
+        </a>
+
+        <!-- ZALO -->
+        <a
+          href="https://zalo.me/0901234567"
+          target="_blank"
+          class="w-12 h-12 bg-sky-500 hover:bg-sky-600 rounded-full flex items-center justify-center text-white shadow-lg transition duration-300 hover:scale-110"
+        >
+          <!-- Zalo SVG (Z inside circle style) -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+          >
+            <path
+              d="M12 2a10 10 0 100 20 10 10 0 000-20zm3.5 13h-7v-1l4.8-5H8.8V8h6.4v1l-4.8 5h5.1v1z"
+            />
+          </svg>
+        </a>
+
+        <!-- Back To Top -->
+        <button
+          id="backToTop"
+          class="w-12 h-12 bg-red-600 hover:bg-red-700 rounded-full flex items-center justify-center text-white shadow-lg transition duration-300 hover:scale-110 opacity-0 translate-y-4 pointer-events-none"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M5 15l7-7 7 7"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <script>
+      window.addEventListener("load", function () {
+        const loader = document.getElementById("loader");
+
+        setTimeout(() => {
+          loader.classList.add("opacity-0");
+
+          setTimeout(() => {
+            loader.style.display = "none";
+          }, 700);
+        }, 500);
+      });
+    </script>
+
+    <!-- Loading Screen -->
+    <div
+      id="loader"
+      class="fixed inset-0 bg-slate-950 flex items-center justify-center z-[9999] transition-opacity duration-700"
+    >
+      <div class="flex flex-col items-center gap-6">
+        <!-- Spinner -->
+        <div
+          class="w-14 h-14 border-4 border-red-600 border-t-transparent rounded-full animate-spin"
+        ></div>
+
+        <p class="text-slate-400 tracking-widest text-sm">CH-TAEKWONDO</p>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const reveals = document.querySelectorAll(".reveal");
+
+        function revealOnScroll() {
+          const windowHeight = window.innerHeight;
+
+          reveals.forEach((el) => {
+            const elementTop = el.getBoundingClientRect().top;
+
+            if (elementTop < windowHeight - 100) {
+              el.classList.add("active");
+            }
+          });
+        }
+
+        window.addEventListener("scroll", revealOnScroll);
+        revealOnScroll();
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const slider = document.getElementById("slider");
+        const dotsContainer = document.getElementById("dots");
+        const wrapper = document.getElementById("sliderWrapper");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        if (!slider || !dotsContainer || !wrapper) return;
+
+        const slides = slider.children;
+        let index = 0;
+        let interval;
+        let startX = 0;
+
+        function updateSlide() {
+          slider.style.transform = `translateX(-${index * 100}%)`;
+
+          [...dotsContainer.children].forEach((dot, i) => {
+            dot.classList.toggle("bg-white", i === index);
+            dot.classList.toggle("bg-white/40", i !== index);
+            dot.classList.toggle("scale-125", i === index);
+          });
+        }
+
+        function nextSlide() {
+          index = (index + 1) % slides.length;
+          updateSlide();
+        }
+
+        function prevSlide() {
+          index = (index - 1 + slides.length) % slides.length;
+          updateSlide();
+        }
+
+        function startAutoSlide() {
+          interval = setInterval(nextSlide, 4000);
+        }
+
+        function stopAutoSlide() {
+          clearInterval(interval);
+        }
+
+        // Button events
+        nextBtn.addEventListener("click", nextSlide);
+        prevBtn.addEventListener("click", prevSlide);
+
+        // Create dots
+        for (let i = 0; i < slides.length; i++) {
+          const dot = document.createElement("button");
+          dot.className =
+            "w-3 h-3 rounded-full bg-white/40 transition-all duration-300";
+          dot.addEventListener("click", () => {
+            index = i;
+            updateSlide();
+          });
+          dotsContainer.appendChild(dot);
+        }
+
+        // Pause on hover
+        wrapper.addEventListener("mouseenter", stopAutoSlide);
+        wrapper.addEventListener("mouseleave", startAutoSlide);
+
+        // Swipe mobile
+        wrapper.addEventListener("touchstart", (e) => {
+          startX = e.touches[0].clientX;
+        });
+
+        wrapper.addEventListener("touchend", (e) => {
+          let endX = e.changedTouches[0].clientX;
+          if (startX - endX > 50) nextSlide();
+          if (endX - startX > 50) prevSlide();
+        });
+
+        updateSlide();
+        startAutoSlide();
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const cards = document.querySelectorAll(".pricing-card");
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.remove("opacity-0", "translate-y-12");
+                entry.target.classList.add("opacity-100", "translate-y-0");
+              }
+            });
+          },
+          { threshold: 0.2 },
+        );
+
+        cards.forEach((card) => observer.observe(card));
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const testimonials = document.querySelectorAll(".testimonial");
+        let index = 0;
+
+        if (testimonials.length === 0) return;
+
+        testimonials[index].classList.add("active");
+
+        function showNextTestimonial() {
+          testimonials[index].classList.remove("active");
+
+          index = (index + 1) % testimonials.length;
+
+          testimonials[index].classList.add("active");
+        }
+
+        setInterval(showNextTestimonial, 4000);
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const counters = document.querySelectorAll(".counter");
+        const speed = 200;
+
+        const observer = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const counter = entry.target;
+                const target = +counter.getAttribute("data-target");
+                let count = 0;
+
+                const updateCount = () => {
+                  const increment = target / speed;
+
+                  if (count < target) {
+                    count += increment;
+                    counter.innerText = Math.ceil(count);
+                    requestAnimationFrame(updateCount);
+                  } else {
+                    counter.innerText = target;
+                  }
+                };
+
+                updateCount();
+                observer.unobserve(counter);
+              }
+            });
+          },
+          { threshold: 0.5 },
+        );
+
+        counters.forEach((counter) => {
+          observer.observe(counter);
+        });
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        let index = 0;
+        const slider = document.getElementById("testimonialSlider");
+        const slides = slider.children;
+
+        window.nextSlide = function () {
+          index = (index + 1) % slides.length;
+          updateSlider();
+        };
+
+        window.prevSlide = function () {
+          index = (index - 1 + slides.length) % slides.length;
+          updateSlider();
+        };
+
+        function updateSlider() {
+          slider.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        setInterval(nextSlide, 5000);
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const overlay = document.getElementById("overlay");
+        const lines = menuBtn.querySelectorAll("span");
+
+        function openMenu() {
+          mobileMenu.classList.remove("translate-x-full");
+          overlay.classList.remove("opacity-0", "pointer-events-none");
+
+          // Animate hamburger thành X
+          lines[0].classList.add("rotate-45", "translate-y-[6px]");
+          lines[1].classList.add("opacity-0");
+          lines[2].classList.add("-rotate-45", "-translate-y-[6px]");
+        }
+
+        function closeMenu() {
+          mobileMenu.classList.add("translate-x-full");
+          overlay.classList.add("opacity-0", "pointer-events-none");
+
+          lines[0].classList.remove("rotate-45", "translate-y-[6px]");
+          lines[1].classList.remove("opacity-0");
+          lines[2].classList.remove("-rotate-45", "-translate-y-[6px]");
+        }
+
+        function isOpen() {
+          return !mobileMenu.classList.contains("translate-x-full");
+        }
+
+        menuBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          isOpen() ? closeMenu() : openMenu();
+        });
+
+        overlay.addEventListener("click", closeMenu);
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", closeMenu);
+        });
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        window.addEventListener("scroll", () => {
+          let current = "";
+
+          sections.forEach((section) => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+
+            if (pageYOffset >= sectionTop - 150) {
+              current = section.getAttribute("id");
+            }
+          });
+
+          navLinks.forEach((link) => {
+            link.classList.remove("text-red-500");
+
+            if (link.getAttribute("href") === "#" + current) {
+              link.classList.add("text-red-500");
+            }
+          });
+        });
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const btn = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function () {
+          if (window.scrollY > 400) {
+            btn.classList.remove(
+              "opacity-0",
+              "translate-y-4",
+              "pointer-events-none",
+            );
+          } else {
+            btn.classList.add(
+              "opacity-0",
+              "translate-y-4",
+              "pointer-events-none",
+            );
+          }
+        });
+
+        btn.addEventListener("click", function () {
+          window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
